@@ -1,7 +1,20 @@
 <div align="center">
-    <a href="https://www.ashishzworld.com">
-  <img src="./ashish-radar-v4.svg" width="100%"/>
+  <a href="https://www.ashishzworld.com">
+    <img src="./ashish-radar-static.svg" width="100%" alt="Developer project radar: KisanHub, Gen AI, Online Voting System and Visitor Management System. Read the project descriptions below."/>
+  </a>
 </div>
+
+[Optional: open the animated radar (continuous motion)](./ashish-radar-v4.svg)
+
+### Projects
+
+- **KisanHub**: Smart agriculture
+- **Gen AI**: Generative AI
+- **Online Voting System**: Secure digital voting
+- **Visitor Management System**: Smart visitor management
+
+The default radar is static for a comfortable, reduced-motion experience. The readable project list also works on small screens and with screen readers.
+
 
 
 <p align="center">
